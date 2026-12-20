@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#05080f">
+  <title>Teléfono AL · Llamadas gratuitas entre usuarios</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/telefono-192.svg" sizes="192x192">
+  <link rel="icon" href="assets/telefono-512.svg" sizes="512x512">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/telefono.css">
+</head>
+<body class="telefono-body">
+  <header class="site-header telefono-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Volver al portfolio de Aitor López Fernández">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+        <span>Teléfono AL</span>
+      </a>
+      <div class="lang-selector-wrapper">
+        <select id="cyber-lang-select" class="cyber-select" aria-label="Seleccionar idioma">
+          <option value="es">🇪🇸 Español</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ru">🇷🇺 Русский</option>
+          <option value="zh-CN">🇨🇳 中文 (Simplificado)</option>
+          <option value="zh-TW">🇨🇳 繁體中文 (Tradicional)</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="ar">🇸🇦 العربية</option>
+          <option value="el">🇬🇷 Ελληνικά</option>
+          <option value="ko">🇰🇷 한국어</option>
+          <option value="he">🇮🇱 עברית</option>
+          <option value="hi">🇮🇳 हिन्दी</option>
+          <option value="bn">🇧🇩 বাংলা</option>
+          <option value="ta">🇮🇳 தமிழ்</option>
+          <option value="th">🇹🇭 ไทย</option>
+          <option value="uk">🇺🇦 Українська</option>
+          <option value="bg">🇧🇬 Български</option>
+          <option value="sr">🇷🇸 Српски</option>
+          <option value="mk">🇲🇰 Македонски</option>
+          <option value="kk">🇰🇿 Қазақша</option>
+          <option value="ky">🇰🇬 Кыргызча</option>
+          <option value="mn">🇲🇳 Монгол</option>
+          <option value="fa">🇮🇷 فارسی</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="yi">✡️ ייִדיש</option>
+          <option value="ne">🇳🇵 नेपाली</option>
+          <option value="mr">🇮🇳 मराठी</option>
+          <option value="te">🇮🇳 తెలుగు</option>
+          <option value="gu">🇮🇳 ગુજરાતી</option>
+          <option value="pa">🇮🇳 ਪੰਜਾਬੀ</option>
+          <option value="ml">🇮🇳 മലയാളം</option>
+          <option value="kn">🇮🇳 ಕನ್ನಡ</option>
+          <option value="km">🇰🇭 ខ្មែរ</option>
+          <option value="lo">🇱🇦 ລາວ</option>
+          <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="si">🇱🇰 සිංහල</option>
+          <option value="ka">🇬🇪 ქართული</option>
+          <option value="hy">🇦🇲 Հայերեն</option>
+          <option value="am">🇪🇹 አማርኛ</option>
+          <option value="ti">🇪🇷 ትግርኛ</option>
+          <option value="fr">🇫🇷 Français</option>
+          <option value="de">🇩🇪 Deutsch</option>
+          <option value="it">🇮🇹 Italiano</option>
+          <option value="pt">🇵🇹 Português</option>
+          <option value="ca">🏴󠁥󠁳󠁣󠁴󠁿 Català</option>
+          <option value="eu">🏴‍☠️ Euskera</option>
+          <option value="gl">🏴󠁥󠁳󠁧󠁡 Galego</option>
+          <option value="pl">🇵🇱 Polski</option>
+          <option value="ro">🇷🇴 Română</option>
+          <option value="nl">🇳🇱 Nederlands</option>
+          <option value="sv">🇸🇻 Svenska</option>
+          <option value="no">🇳🇴 Norsk</option>
+          <option value="da">🇩🇰 Dansk</option>
+          <option value="fi">🇫🇮 Suomi</option>
+          <option value="cs">🇨🇿 Čeština</option>
+          <option value="sk">🇸🇰 Slovenčina</option>
+          <option value="hu">🇭🇺 Magyar</option>
+          <option value="tr">🇹🇷 Türkçe</option>
+          <option value="vi">🇻🇳 Tiếng Việt</option>
+          <option value="id">🇮🇩 Bahasa Indonesia</option>
+          <option value="ms">🇲🇾 Bahasa Melayu</option>
+          <option value="tl">🇵🇭 Tagalog</option>
+          <option value="sw">🇹🇿 Kiswahili</option>
+          <option value="eo">🟢 Esperanto</option>
+          <option value="la">🏛️ Latina</option>
+        </select>
+        <div id="google_translate_element" style="display:none;"></div>
+      </div>
+      <div class="header-actions" id="phone-header-actions" hidden>
+        <span class="user-chip" id="phone-user-chip" title="">
+          <span class="user-chip__avatar" id="phone-user-avatar">A</span>
+          <span class="user-chip__name" id="phone-user-name">Usuario</span>
+        </span>
+        <button class="btn btn--ghost btn--sm" type="button" id="btn-telefono-logout">Cerrar sesión</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="phone-main">
+    <!-- Aviso si se abre con file:// -->
+    <section class="phone-panel" id="file-warning" hidden>
+      <div class="phone-card telefono-center">
+        <h2>⚠️ Ejecuta el servidor local</h2>
+        <p class="phone__lead">Estás abriendo la página directamente desde tu equipo (<code>file://</code>). Para que el backend COBOL y el servidor de llamadas funcionen, debes ejecutar <strong>iniciar.bat</strong> y abrir:</p>
+        <p><a class="btn btn--primary" href="http://localhost:3000/telefono.html">Abrir http://localhost:3000/telefono.html</a></p>
+      </div>
+    </section>
+
+    <!-- Panel de Autenticación (Login / Registro) -->
+    <section class="phone-panel" id="phone-auth-panel" hidden>
+      <div class="phone-card">
+        <div class="phone__header">
+          <svg class="icon phone__icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <h2>Teléfono AL</h2>
+        </div>
+        <p class="phone__lead">Inicia sesión o crea una cuenta para hacer y recibir llamadas gratuitas entre usuarios registrados.</p>
+        
+        <div class="auth-tabs" role="tablist" aria-label="Acceso o registro teléfono">
+          <button class="auth-tab is-active" type="button" role="tab" aria-selected="true" data-phone-tab="login">Iniciar sesión</button>
+          <button class="auth-tab" type="button" role="tab" aria-selected="false" data-phone-tab="registro">Crear cuenta</button>
+        </div>
+
+        <!-- Formulario de Login -->
+        <form class="form" id="form-phone-login" novalidate>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required placeholder="tu@correo.com">
+          </label>
+          <label>Contraseña
+            <input type="password" name="password" autocomplete="current-password" required placeholder="••••••••">
+          </label>
+          <p class="form-error" id="phone-login-error" role="alert" hidden></p>
+          <button class="btn btn--primary btn--full" type="submit">Entrar</button>
+        </form>
+
+        <!-- Formulario de Registro -->
+        <form class="form" id="form-phone-registro" novalidate hidden>
+          <label>Nombre y apellidos
+            <input type="text" name="nombre" autocomplete="name" maxlength="80" required placeholder="Tu Nombre">
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required placeholder="tu@correo.com">
+          </label>
+          <label>Contraseña
+            <input type="password" name="password" autocomplete="new-password" minlength="8" required placeholder="Mínimo 8 caracteres">
+          </label>
+          <p class="form-hint">Mínimo 8 caracteres, al menos una letra y un número.</p>
+          <p class="form-error" id="phone-registro-error" role="alert" hidden></p>
+          <button class="btn btn--primary btn--full" type="submit">Crear cuenta y entrar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Panel Principal de Teléfono (App) -->
+    <section class="phone-panel" id="phone-app-panel" hidden>
+      <div class="phone-card phone-app-card">
+
+        <!-- Barra de estado -->
+        <div class="phone__status">
+          <div class="phone__status-row">
+            <span class="dot" id="phone-status-dot"></span>
+            <span id="phone-status-text">Conectando...</span>
+          </div>
+        </div>
+
+        <!-- Navegación interna de la app de teléfono -->
+        <div class="phone-nav-tabs" role="tablist">
+          <button class="phone-nav-tab is-active" type="button" data-phone-view="dialer">Marcador</button>
+          <button class="phone-nav-tab" type="button" data-phone-view="contacts">Contactos</button>
+          <button class="phone-nav-tab" type="button" data-phone-view="history">Historial</button>
+        </div>
+
+        <!-- Vista 1: Marcador -->
+        <div class="phone-view" id="phone-view-dialer">
+          <div class="phone__dialer-input">
+            <input type="text" id="phone-target" placeholder="Email del usuario (ej. aitor@example.com)" maxlength="120" autocomplete="off">
+          </div>
+
+          <div class="phone__keypad" id="phone-keypad">
+            <button type="button" data-key="1">1</button>
+            <button type="button" data-key="2">2<span>ABC</span></button>
+            <button type="button" data-key="3">3<span>DEF</span></button>
+            <button type="button" data-key="4">4<span>GHI</span></button>
+            <button type="button" data-key="5">5<span>JKL</span></button>
+            <button type="button" data-key="6">6<span>MNO</span></button>
+            <button type="button" data-key="7">7<span>PQRS</span></button>
+            <button type="button" data-key="8">8<span>TUV</span></button>
+            <button type="button" data-key="9">9<span>WXYZ</span></button>
+            <button type="button" data-key="*">*</button>
+            <button type="button" data-key="0">0<span>+</span></button>
+            <button type="button" data-key="#">#</button>
+            <button type="button" data-key="back" class="keypad__back" aria-label="Borrar">
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </div>
+
+          <div class="phone__dialer-actions">
+            <button class="btn btn--primary btn--full" type="button" id="btn-call" disabled>Llamar</button>
+          </div>
+        </div>
+
+        <!-- Vista 2: Contactos -->
+        <div class="phone-view" id="phone-view-contacts" hidden>
+          <div class="phone__history-header">
+            <h2>Contactos</h2>
+            <button class="btn btn--ghost btn--sm" type="button" id="btn-add-contact">+ Añadir</button>
+          </div>
+          <form id="form-add-contact" hidden novalidate>
+            <label>
+              <span>Email del usuario registrado</span>
+              <input type="email" name="contactEmail" placeholder="usuario@example.com" required>
+            </label>
+            <div class="phone__dialer-actions">
+              <button class="btn btn--primary btn--sm" type="button" id="btn-save-contact">Guardar</button>
+              <button class="btn btn--ghost btn--sm" type="button" id="btn-cancel-contact">Cancelar</button>
+            </div>
+            <p class="form-error" id="contact-error" role="alert" hidden></p>
+          </form>
+          <ul class="phone-list" id="phone-contacts-list"></ul>
+          <p class="phone__empty" id="phone-contacts-empty" hidden>No hay contactos guardados.</p>
+        </div>
+
+        <!-- Vista 3: Historial -->
+        <div class="phone-view" id="phone-view-history" hidden>
+          <div class="phone__history-header">
+            <h2>Historial de llamadas</h2>
+            <button class="btn btn--ghost btn--sm" type="button" id="btn-clear-history">Vaciar</button>
+          </div>
+          <ul class="phone-list" id="phone-history-list"></ul>
+          <p class="phone__empty" id="phone-history-empty" hidden>Sin llamadas registradas.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Overlay: Llamada entrante -->
+    <div class="phone-overlay" id="phone-incoming" hidden>
+      <div class="phone-card phone-incoming-card">
+        <p class="phone__incoming-label">Llamada entrante</p>
+        <h3 id="phone-incoming-from">Usuario</h3>
+        <p class="phone__incoming-hint">Llamada gratuita app-a-app</p>
+        <div class="phone__incoming-actions">
+          <button class="btn btn--primary btn--full" type="button" id="btn-answer">Aceptar</button>
+          <button class="btn btn--danger btn--full" type="button" id="btn-reject">Rechazar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay: Llamada activa -->
+    <div class="phone-overlay" id="phone-active" hidden>
+      <div class="phone-card phone-active-card">
+        <h3 id="phone-active-peer">En llamada</h3>
+        <div class="phone__timer" id="phone-timer">00:00</div>
+        <p class="phone__active-secure">🔒 Cifrado de extremo a extremo (WebRTC)</p>
+        <div class="phone__active-actions">
+          <button class="btn btn--ghost btn--full" type="button" id="btn-mute">Silenciar micro</button>
+          <button class="btn btn--danger btn--full" type="button" id="btn-hangup">Colgar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <audio id="phone-ringtone" loop></audio>
+  <audio id="phone-remote" autoplay playsinline></audio>
+
+  <!-- Sprites SVG ocultos -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5h3.2l1.6 4.2-2.1 1.6a14 14 0 0 0 5.5 5.5l1.6-2.1 4.2 1.6v3.2a1.8 1.8 0 0 1-1.9 1.8A16.5 16.5 0 0 1 3.7 6.4 1.8 1.8 0 0 1 5.5 4.5Z"/></symbol>
+  </svg>
+
+  <script src="js/api.js" defer></script>
+  <script src="js/telefono.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+</body>
+</html>

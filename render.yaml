@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: aitor-portfolio-cobol
+    env: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: COOKIE_SECURE
+        value: 1
+      - key: TRUST_PROXY
+        value: 1

@@ -1,0 +1,488 @@
+/* =========================================================
+   Teléfono AL — Estilos del marcador WebRTC
+   ========================================================= */
+
+:root {
+  --phone-bg: #05080f;
+  --phone-surface: #0b1322;
+  --phone-surface-2: #0f1a2d;
+  --phone-border: rgba(34, 211, 238, 0.18);
+  --phone-border-active: rgba(52, 211, 153, 0.35);
+  --phone-text: #e8f1ff;
+  --phone-muted: #8fa6c4;
+  --phone-cyan: #22d3ee;
+  --phone-green: #34d399;
+  --phone-danger: #fb7185;
+}
+
+body.telefono-body {
+  background: var(--phone-bg);
+  color: var(--phone-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+.site-header.telefono-header {
+  background: rgba(5, 8, 15, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--phone-border);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  padding: 0 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--phone-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.brand svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--phone-cyan);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.65rem;
+  font-size: 0.85rem;
+}
+
+.user-chip__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--phone-cyan), var(--phone-green));
+  color: #000;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+}
+
+.user-chip__name {
+  color: var(--phone-text);
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.phone-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.phone-panel {
+  width: 100%;
+  max-width: 420px;
+}
+
+.phone-card {
+  background: var(--phone-surface);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.telefono-center {
+  text-align: center;
+  align-items: center;
+}
+
+.phone__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.phone__icon {
+  width: 28px;
+  height: 28px;
+  stroke: var(--phone-cyan);
+}
+
+.phone__header h2 {
+  font-size: 1.35rem;
+  color: var(--phone-text);
+  margin: 0;
+}
+
+.phone__lead {
+  color: var(--phone-muted);
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Estado de conexión */
+.phone__status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.phone__status-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--phone-danger);
+  box-shadow: 0 0 8px var(--phone-danger);
+}
+
+.dot.online {
+  background: var(--phone-green);
+  box-shadow: 0 0 10px var(--phone-green);
+}
+
+/* Pestañas internas de la app */
+.phone-nav-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.35rem;
+  background: var(--phone-surface-2);
+  padding: 0.35rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--phone-border);
+}
+
+.phone-nav-tab {
+  background: transparent;
+  border: none;
+  color: var(--phone-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.phone-nav-tab.is-active {
+  background: var(--phone-surface);
+  color: var(--phone-cyan);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.phone-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Marcador */
+.phone__dialer-input input {
+  width: 100%;
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+  color: var(--phone-text);
+  padding: 0.85rem 1rem;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.phone__dialer-input input:focus {
+  outline: none;
+  border-color: var(--phone-cyan);
+}
+
+.phone__keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+.phone__keypad button {
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+  color: var(--phone-text);
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 0.85rem 0.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.phone__keypad button:active {
+  background: rgba(34, 211, 238, 0.15);
+  border-color: var(--phone-cyan);
+}
+
+.phone__keypad button span {
+  font-size: 0.6rem;
+  font-weight: 400;
+  color: var(--phone-muted);
+  letter-spacing: 0.05em;
+}
+
+.phone__keypad button.keypad__back {
+  background: transparent;
+  border: 1px dashed var(--phone-border);
+  color: var(--phone-muted);
+}
+
+.phone__keypad button.keypad__back svg {
+  width: 20px;
+  height: 20px;
+}
+
+.phone__dialer-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Overlays / Pantallas de llamada */
+.phone-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 8, 15, 0.92);
+  backdrop-filter: blur(16px);
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.phone-incoming-card,
+.phone-active-card {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  align-items: center;
+  border-color: var(--phone-border-active);
+  animation: pulseCard 2s infinite ease-in-out;
+}
+
+@keyframes pulseCard {
+  0%, 100% { box-shadow: 0 0 20px rgba(52, 211, 153, 0.15); }
+  50% { box-shadow: 0 0 40px rgba(52, 211, 153, 0.3); }
+}
+
+.phone__incoming-label {
+  color: var(--phone-cyan);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin: 0;
+}
+
+.phone-incoming-card h3,
+.phone-active-card h3 {
+  font-size: 1.5rem;
+  color: var(--phone-text);
+  margin: 0;
+}
+
+.phone__incoming-hint,
+.phone__active-secure {
+  color: var(--phone-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.phone__incoming-actions,
+.phone__active-actions {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.phone__timer {
+  font-family: var(--font-mono);
+  font-size: 2.25rem;
+  color: var(--phone-green);
+  letter-spacing: 0.05em;
+  margin: 0.5rem 0;
+}
+
+/* Listas de historial y contactos */
+.phone__history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.phone__history-header h2 {
+  font-size: 1rem;
+  color: var(--phone-text);
+  margin: 0;
+}
+
+.phone-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.phone-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 0.85rem;
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+}
+
+.phone-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.phone-item__name {
+  color: var(--phone-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.phone-item__meta {
+  color: var(--phone-muted);
+  font-size: 0.75rem;
+}
+
+.phone__empty {
+  color: var(--phone-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 1.5rem;
+  margin: 0;
+}
+
+/* Formularios dentro de vistas */
+#form-add-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.85rem;
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+}
+
+#form-add-contact label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  color: var(--phone-muted);
+}
+
+#form-add-contact input {
+  background: var(--phone-surface);
+  border: 1px solid var(--phone-border);
+  border-radius: var(--radius-sm);
+  color: var(--phone-text);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Traductor Google Cyber ---------- */
+.lang-selector-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+#google_translate_element .goog-te-combo {
+  background: var(--phone-surface-2);
+  border: 1px solid var(--phone-border);
+  color: var(--phone-text);
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  font-family: var(--font-sans);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#google_translate_element .goog-te-combo:hover,
+#google_translate_element .goog-te-combo:focus {
+  border-color: var(--phone-cyan);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.2);
+}
+
+#google_translate_element .goog-te-gadget {
+  color: transparent !important;
+  font-size: 0 !important;
+}
+
+#google_translate_element .goog-te-gadget span {
+  display: none !important;
+}
+
+#google_translate_element .goog-logo-link {
+  display: none !important;
+}
+
+.goog-te-banner-frame,
+.skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}

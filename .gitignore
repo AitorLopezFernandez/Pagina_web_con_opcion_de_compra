@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Entorno y secretos
+.env
+data/.secret
+
+# Datos generados en tiempo de ejecucion
+data/*.dat
+data/auditoria.log
+
+# Binarios COBOL compilados en WSL (se regeneran con scripts/setup.ps1)
+cobol/bin/*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

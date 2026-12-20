@@ -1,0 +1,15 @@
+{
+  "name": "aitor-lopez-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio profesional de Aitor Lopez Fernandez con backend COBOL y pagos reales con Stripe (3D Secure).",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "setup": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "reset-data": "powershell -ExecutionPolicy Bypass -File scripts/reset-data.ps1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

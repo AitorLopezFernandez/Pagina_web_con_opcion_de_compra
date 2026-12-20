@@ -1,0 +1,157 @@
+/* =========================================================
+   CV público — Estilos de impresión (A4)
+   ========================================================= */
+
+@page {
+  size: A4;
+  margin: 13mm 14mm;
+}
+
+html,
+body {
+  background: #fff !important;
+  color: #111 !important;
+}
+
+html.js .reveal,
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.no-print,
+.cv-actions {
+  display: none !important;
+}
+
+.cv-page {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: #fff !important;
+  color: #111 !important;
+  font-size: 9.6pt;
+  line-height: 1.38;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.cv-header {
+  gap: 5mm;
+  padding-bottom: 3mm;
+  border-bottom: 1.6pt solid #111;
+}
+
+.cv-header__mark {
+  width: 13mm;
+  height: 13mm;
+  border-radius: 3mm;
+  background: #0b1322 !important;
+  color: #67e8f9 !important;
+  font-size: 12pt;
+}
+
+.cv-eyebrow {
+  margin-bottom: 0.5mm;
+  font-size: 7pt;
+  color: #0e7490 !important;
+}
+
+.cv-page h1 {
+  margin-bottom: 0.8mm;
+  font-size: 19pt;
+  color: #0b1322 !important;
+}
+
+.cv-role {
+  margin-bottom: 0.8mm;
+  font-size: 8.6pt;
+}
+
+.cv-contact {
+  font-size: 8pt;
+}
+
+.cv-page a {
+  color: #0e7490 !important;
+  text-decoration: none;
+}
+
+.cv-section {
+  margin-top: 4mm;
+}
+
+.cv-section h2 {
+  margin-bottom: 2mm;
+  padding-bottom: 0.8mm;
+  font-size: 8.8pt;
+  border-bottom: 0.6pt solid #9ca3af;
+  color: #0e7490 !important;
+}
+
+.cv-section h3 {
+  font-size: 9.4pt;
+}
+
+.cv-section p,
+.cv-section li {
+  font-size: 8.8pt;
+}
+
+.cv-item {
+  margin-bottom: 2.2mm;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.cv-item:last-child {
+  margin-bottom: 0;
+}
+
+.cv-item__head {
+  gap: 0 4mm;
+}
+
+.cv-item__head span {
+  font-size: 8pt;
+}
+
+.cv-item__place {
+  margin: 0.3mm 0 0.8mm;
+  font-size: 8.2pt !important;
+}
+
+.cv-section ul {
+  margin-top: 0.6mm;
+}
+
+.cv-section li {
+  margin-bottom: 0.2mm;
+}
+
+.cv-skills p {
+  margin-bottom: 0.8mm;
+}
+
+.cv-grid {
+  gap: 5mm;
+}
+
+.cv-note {
+  margin-top: 4mm;
+  padding-top: 1.6mm;
+  font-size: 7pt;
+}
+
+/* La página legal y el portfolio no están pensados para imprimirse,
+   pero si el usuario imprime otra página se evitan fondos oscuros. */
+.site-header,
+.site-footer,
+.cart-panel,
+.cart-backdrop,
+.toasts {
+  display: none !important;
+}

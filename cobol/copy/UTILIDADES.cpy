@@ -1,0 +1,16 @@
+       INICIALIZAR-FECHA.
+           MOVE FUNCTION CURRENT-DATE TO WS-CURRENT-DATE
+           MOVE WS-CURRENT-DATE(1:4) TO WS-YYYY
+           MOVE WS-CURRENT-DATE(5:2) TO WS-MM
+           MOVE WS-CURRENT-DATE(7:2) TO WS-DD
+           MOVE WS-CURRENT-DATE(9:2) TO WS-HH
+           MOVE WS-CURRENT-DATE(11:2) TO WS-MIN
+           MOVE WS-CURRENT-DATE(13:2) TO WS-SS
+           MOVE SPACES TO WS-TODAY WS-TIMESTAMP
+           STRING WS-YYYY "-" WS-MM "-" WS-DD
+               INTO WS-TODAY
+           END-STRING
+           STRING WS-TODAY " " WS-HH ":" WS-MIN ":" WS-SS
+               INTO WS-TIMESTAMP
+           END-STRING
+           .

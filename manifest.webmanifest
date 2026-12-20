@@ -1,0 +1,29 @@
+{
+  "name": "Teléfono AL",
+  "short_name": "Teléfono AL",
+  "description": "Llamadas gratuitas entre usuarios registrados del portfolio de Aitor López Fernández. WebRTC, sin Twilio.",
+  "start_url": "telefono.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05080f",
+  "theme_color": "#05080f",
+  "icons": [
+    {
+      "src": "assets/telefono-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/telefono-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["communication", "productivity"],
+  "lang": "es"
+}
