@@ -85,9 +85,16 @@ function execute(program, lines) {
 
     let child;
     try {
-      child = spawn('wsl.exe', args, { windowsHide: true, stdio: ['pipe', 'pipe', 'pipe'] });
+      if (process.platform === 'win32') {
+        const command = `cd ${shellQuote(config.WSL_PROJECT_DIR)} && exec ./cobol/bin/${program}`;
+        const args = ['-d', config.WSL_DISTRO, '--', 'bash', '-lc', command];
+        child = spawn('wsl.exe', args, { windowsHide: true, stdio: ['pipe', 'pipe', 'pipe'] });
+      } else {
+        const binPath = path.join(config.ROOT, 'cobol', 'bin', program);
+        child = spawn(binPath, [], { stdio: ['pipe', 'pipe', 'pipe'] });
+      }
     } catch (err) {
-      reject(new CobolError('WSL_NO_DISPONIBLE', 'No se pudo iniciar WSL para ejecutar COBOL'));
+      reject(new CobolError('COBOL_NO_DISPONIBLE', 'No se pudo iniciar el proceso para ejecutar COBOL'));
       return;
     }
 

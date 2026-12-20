@@ -9,7 +9,7 @@ const { runCobol, missingBinaries } = require('./cobol');
 const stripe = require('./stripe');
 const telefono = require('./telefono');
 
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const MAX_JSON = 64 * 1024;
 const MAX_WEBHOOK = 1024 * 1024;
 
