@@ -12,8 +12,8 @@ WORKDIR /app
 # Copiar código fuente
 COPY . .
 
-# Dar permisos de ejecución y compilar los programas COBOL
-RUN chmod +x cobol/build.sh && ./cobol/build.sh
+# Dar permisos de ejecución, generar páginas de idiomas y compilar los programas COBOL
+RUN chmod +x cobol/build.sh && node scripts/generate-langs.js && ./cobol/build.sh
 
 # Configurar puerto y entorno
 ENV PORT=3000

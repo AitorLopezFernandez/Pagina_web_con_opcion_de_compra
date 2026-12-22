@@ -443,6 +443,9 @@ function resolveStatic(pathname) {
     '/manifest.webmanifest': 'manifest.webmanifest'
   };
   if (aliases[pathname]) return path.join(config.ROOT, aliases[pathname]);
+  if (/^\/index_[a-zA-Z0-9_-]+\.html$/.test(pathname)) {
+    return path.join(config.ROOT, pathname);
+  }
   const allowedPrefixes = ['/css/', '/js/', '/assets/'];
   if (!allowedPrefixes.some((prefix) => pathname.startsWith(prefix))) return null;
   let decoded;

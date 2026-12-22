@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aitor López Fernández | Técnico Informático, DAM y Ciberseguridad</title>
+  <meta name="description" content="Portfolio profesional de Aitor López Fernández, técnico informático y desarrollador de aplicaciones multiplataforma en Donostia-San Sebastián. Servicios de soporte, desarrollo web, ciberseguridad, IA y Big Data.">
+  <meta name="author" content="Aitor López Fernández">
+  <meta name="theme-color" content="#05080f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Aitor López Fernández | Portfolio técnico">
+  <meta property="og:description" content="Técnico informático, desarrollador multiplataforma, ciberseguridad e IA & Big Data. Servicios profesionales con pago seguro.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/maps.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/translations.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5.5A1.5 1.5 0 0 0 4 5.5v13A1.5 1.5 0 0 0 5.5 20H10"/><path d="M9 12h11m0 0-3.5-3.5M20 12l-3.5 3.5"/></symbol>
+    <symbol id="i-orders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10l2 3v13H5V7l2-3Z"/><path d="M8.5 11h7M8.5 15h7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5H3.8V20h2.7V8.5ZM5.15 4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2ZM20.2 13.4c0-3.1-1.65-4.55-3.85-4.55-1.78 0-2.58.98-3.02 1.67V8.5H10.6V20h2.73v-6.09c0-1.6.3-3.15 2.28-3.15 1.95 0 1.97 1.83 1.97 3.25V20h2.72v-6.6Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 1 0-13 0c0 5.4 6.5 11 6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19 6v5.5c0 4.4-2.9 7.4-7 9-4.1-1.6-7-4.6-7-9V6l7-2.5Z"/><path d="m9 12 2.1 2.1L15.2 10"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5"/><path d="M12 14.5v2.6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.3 4.3L19 7"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4m7-8 4 4-4 4M13.5 5l-3 14"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a3.5 3.5 0 0 0-4.8 4.8L4 17l3 3 5.7-5.7a3.5 3.5 0 0 0 4.8-4.8l-2.1 2.1-2.2-.5-.5-2.2 2.1-2.1Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.7 9l5.8 1.7-5.8 1.8L12 18l-1.7-5.5L4.5 10.7 10.3 9 12 3.5ZM19 16.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 6.5 5-2.2 7 2.4 5-2.2v13l-5 2.2-7-2.4-5 2.2v-13Z"/><path d="M8.5 4.3v13M15.5 6.7v13"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15M9.5 7V4.5h5V7M7 7l.8 12.5h8.4L17 7M10.2 10.5v6M13.8 10.5v6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5h3.2l1.6 4.2-2.1 1.6a14 14 0 0 0 5.5 5.5l1.6-2.1 4.2 1.6v3.2a1.8 1.8 0 0 1-1.9 1.8A16.5 16.5 0 0 1 3.7 6.4 1.8 1.8 0 0 1 5.5 4.5Z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Aitor López Fernández, inicio">
+        <img class="brand__logo" src="assets/Emblema dorado ALF con letras rojas.png" alt="" width="36" height="36" decoding="async">
+        <span class="brand__text">
+          <strong>Aitor López</strong>
+          <small>Técnico Informático · DAM</small>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+        <a href="#formacion" data-i18n="nav_formacion">Formación</a>
+        <a href="#experiencia" data-i18n="nav_experiencia">Experiencia</a>
+        <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
+        <a href="#conocimientos" data-i18n="nav_conocimientos">Conocimientos</a>
+        <a href="#servicios" data-i18n="nav_servicios">Servicios</a>
+        <a href="telefono.html" data-i18n="nav_telefono">Teléfono</a>
+        <a href="#contacto" data-i18n="nav_contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <select id="cyber-lang-select" class="cyber-select" aria-label="Seleccionar idioma" onchange="if(this.value==='es')window.location.href='index.html';else window.location.href='index_' + this.value.replace('-', '_') + '.html';">
+        <option value="es" >🇪🇸 Español</option>
+        <option value="en" >🇬🇧 English</option>
+        <option value="ru" >🇷🇺 Русский</option>
+        <option value="zh-CN" >🇨🇳 中文 (Simplificado)</option>
+        <option value="zh-TW" >🇨🇳 繁體中文 (Tradicional)</option>
+        <option value="ja" >🇯🇵 日本語</option>
+        <option value="ar" >🇸🇦 العربية</option>
+        <option value="el" >🇬🇷 Ελληνικά</option>
+        <option value="ko" >🇰🇷 한국어</option>
+        <option value="he" >🇮🇱 עברית</option>
+        <option value="hi" >🇮🇳 हिन्दी</option>
+        <option value="bn" >🇧🇩 বাংলা</option>
+        <option value="ta" >🇮🇳 தமிழ்</option>
+        <option value="th" >🇹🇭 ไทย</option>
+        <option value="uk" >🇺🇦 Українська</option>
+        <option value="bg" >🇧🇬 Български</option>
+        <option value="sr" >🇷🇸 Српски</option>
+        <option value="mk" >🇲🇰 Македонски</option>
+        <option value="kk" >🇰🇿 Қазақша</option>
+        <option value="ky" >🇰🇬 Кыргызча</option>
+        <option value="mn" >🇲🇳 Монгол</option>
+        <option value="fa" >🇮🇷 فارسی</option>
+        <option value="ur" >🇵🇰 اردو</option>
+        <option value="yi" >✡️ ייִדיש</option>
+        <option value="ne" >🇳🇵 नेपाली</option>
+        <option value="mr" >🇮🇳 मराठी</option>
+        <option value="te" >🇮🇳 తెలుగు</option>
+        <option value="gu" >🇮🇳 ગુજરાતી</option>
+        <option value="pa" >🇮🇳 ਪੰਜਾਬੀ</option>
+        <option value="ml" >🇮🇳 മലയാളം</option>
+        <option value="kn" >🇮🇳 ಕನ್ನಡ</option>
+        <option value="km" >🇰🇭 ខ្មែរ</option>
+        <option value="lo" >🇱🇦 ລາວ</option>
+        <option value="my" >🇲🇲 မြန်မာ</option>
+        <option value="si" >🇱🇰 සිංහල</option>
+        <option value="ka" >🇬🇪 ქართული</option>
+        <option value="hy" >🇦🇲 Հայերեն</option>
+        <option value="am" >🇪🇹 አማርኛ</option>
+        <option value="ti" >🇪🇷 ትግርኛ</option>
+        <option value="fr" >🇫🇷 Français</option>
+        <option value="de" >🇩🇪 Deutsch</option>
+        <option value="it" >🇮🇹 Italiano</option>
+        <option value="pt" >🇵🇹 Português</option>
+        <option value="ca" >🏴󠁥󠁳󠁣󠁴󠁿 Català</option>
+        <option value="eu" >🏴‍☠️ Euskera</option>
+        <option value="gl" >🏴󠁥󠁳󠁧󠁡 Galego</option>
+        <option value="pl" >🇵🇱 Polski</option>
+        <option value="ro" >🇷🇴 Română</option>
+        <option value="nl" >🇳🇱 Nederlands</option>
+        <option value="sv" >🇸🇻 Svenska</option>
+        <option value="no" >🇳🇴 Norsk</option>
+        <option value="da" >🇩🇰 Dansk</option>
+        <option value="fi" >🇫🇮 Suomi</option>
+        <option value="cs" >🇨🇿 Čeština</option>
+        <option value="sk" >🇸🇰 Slovenčina</option>
+        <option value="hu" >🇭🇺 Magyar</option>
+        <option value="tr" >🇹🇷 Türkçe</option>
+        <option value="vi" selected>🇻🇳 Tiếng Việt</option>
+        <option value="id" >🇮🇩 Bahasa Indonesia</option>
+        <option value="ms" >🇲🇾 Bahasa Melayu</option>
+        <option value="tl" >🇵🇭 Tagalog</option>
+        <option value="sw" >🇹🇿 Kiswahili</option>
+        <option value="eo" >🟢 Esperanto</option>
+        <option value="la" >🏛️ Latina</option>
+      </select>
+        <div id="google_translate_element" style="display:none;"></div>
+        <button class="btn btn--ghost btn--sm header-auth" id="btn-auth" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+          <span>Entrar</span>
+        </button>
+        <span class="user-chip" id="user-chip" hidden>
+          <span class="user-chip__avatar" id="user-initials" aria-hidden="true">A</span>
+          <span class="user-chip__name" id="user-name">Cuenta</span>
+        </span>
+        <button class="btn btn--ghost btn--sm" id="btn-pedidos" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-orders"></use></svg>
+          <span>Mis pedidos</span>
+        </button>
+        <button class="icon-btn" id="btn-logout" type="button" aria-label="Cerrar sesión" title="Cerrar sesión" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-logout"></use></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="btn-cart" type="button" aria-label="Abrir carrito">
+          <svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg>
+          <span class="cart-btn__count" id="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navegación móvil" hidden>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#formacion">Formación</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#conocimientos">Conocimientos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="telefono.html">Teléfono AL</a>
+      <a href="#contacto">Contacto</a>
+      <a href="cv.html" target="_blank" rel="noopener">Ver CV</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Portfolio profesional · Donostia-San Sebastián</p>
+          <h1>Aitor López <span>Fernández</span></h1>
+          <p class="hero__roles"><span class="hero__roles-prefix" data-i18n="hero_role_prefix">Especializado en</span> <span id="rol-dinamico">Técnico Informático</span></p>
+          <p class="hero__lead" data-i18n="hero_desc">Técnico informático y desarrollador de aplicaciones multiplataforma, con Máster en Ciberseguridad y Bootcamp de IA &amp; Big Data en curso. Me gusta convertir problemas técnicos en soluciones reales, seguras y bien terminadas.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#servicios"><span data-i18n="btn_services">Ver servicios</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="btn btn--ghost" href="cv.html" target="_blank" rel="noopener" data-i18n="btn_cv">Ver CV</a>
+            <a class="btn btn--ghost" href="#contacto" data-i18n="btn_contact">Contacto</a>
+          </div>
+          <ul class="hero__badges" aria-label="Datos destacados">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Pago seguro con Stripe</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> 3D Secure</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Donostia-San Sebastián</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="monogram monogram--photo">
+            <div class="monogram__ring" aria-hidden="true"></div>
+            <div class="monogram__ring monogram__ring--2" aria-hidden="true"></div>
+            <div class="monogram__core monogram__core--photo">
+              <img
+                class="monogram__photo"
+                id="hero-photo"
+                src="assets/Aitor.jpg"
+                alt="Retrato de Aitor López Fernández"
+                width="260"
+                height="260"
+                decoding="async"
+                fetchpriority="high"
+              >
+              <div class="monogram__fallback" id="hero-photo-fallback" aria-hidden="true" hidden>
+                <span class="monogram__letters">AL</span>
+                <span class="monogram__tag">&lt;desarrollador /&gt;</span>
+              </div>
+            </div>
+            <span class="monogram__dot monogram__dot--1" aria-hidden="true"></span>
+            <span class="monogram__dot monogram__dot--2" aria-hidden="true"></span>
+            <span class="monogram__dot monogram__dot--3" aria-hidden="true"></span>
+          </div>
+          <div class="hero__stats">
+            <div><strong>5</strong><span data-i18n="stat_titles">titulaciones</span></div>
+            <div><strong>3</strong><span data-i18n="stat_langs">idiomas</span></div>
+            <div><strong>2</strong><span data-i18n="stat_exp">experiencias IT</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_about_eyebrow">01 — Sobre mí</p>
+          <h2 data-i18n="sec_about_title">Perfil técnico, curioso y en constante aprendizaje</h2>
+          <p class="section__lead">Soy Aitor López Fernández, técnico informático y desarrollador de aplicaciones multiplataforma afincado en Donostia. Me formé en Cebanc en Sistemas Microinformáticos y Redes y en Desarrollo de Aplicaciones Multiplataforma, y sigo creciendo con un Máster en Ciberseguridad y un Bootcamp de IA &amp; Big Data en la Cámara de Comercio de Bilbao. He trabajado en soporte IT y mantenimiento web en Lisboa y Donostia, y disfruto resolviendo problemas técnicos, aprendiendo tecnologías nuevas y colaborando en entornos internacionales.</p>
+        </header>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+            <h3>Lo que hago</h3>
+            <ul class="list-check">
+              <li>Desarrollo de aplicaciones multiplataforma</li>
+              <li>Soporte técnico y reparación de equipos</li>
+              <li>Mantenimiento y mejora de páginas web</li>
+              <li>Buenas prácticas y fundamentos de ciberseguridad</li>
+              <li>Formación en IA y Big Data</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+            <h3>Idiomas</h3>
+            <div class="lang"><span>Español</span><span class="badge">Nativo</span></div>
+            <div class="lang"><span>Inglés</span><span class="badge">Intermedio</span></div>
+            <div class="lang"><span>Euskera</span><span class="badge">Intermedio</span></div>
+            <p class="muted">Estancia en Richmond (Virginia, EE. UU.) y curso de inglés en Florida.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            <h3>Fuera del código</h3>
+            <p>Nadador en el Club Atlético San Sebastián y tenis en el Real Club de Tenis de San Sebastián. Disciplina, constancia y trabajo en equipo dentro y fuera del ordenador.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span>
+            <h3>Otros datos</h3>
+            <ul class="list-check">
+              <li>Carnet de conducir B y vehículo</li>
+              <li>Disponibilidad para viajar</li>
+              <li>Formación básica en prevención de riesgos laborales (2022)</li>
+              <li>Experiencia internacional: Portugal y Estados Unidos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="formacion">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_formacion_eyebrow">02 — Formación</p>
+          <h2 data-i18n="sec_formacion_title">Formación académica y aprendizaje continuo</h2>
+          <p class="section__lead">De los sistemas microinformáticos al desarrollo multiplataforma, pasando por la ciberseguridad y, ahora, la inteligencia artificial y los datos.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2026 — 2027</div>
+            <div class="card timeline__card">
+              <div class="timeline__title">
+                <h3>Bootcamp IA &amp; Data</h3>
+                <span class="badge badge--live">En curso</span>
+              </div>
+              <p class="timeline__place">Cámara de Comercio de Bilbao · Bilbao</p>
+              <p>Formación intensiva en inteligencia artificial, datos y su aplicación práctica en empresa.</p>
+              <div class="tags"><span>IA</span><span>Big Data</span><span>Datos</span></div>
+              <a class="link-inline" href="https://www.google.com/maps/search/?api=1&query=C%C3%A1mara+de+Comercio+de+Bilbao+Alameda+de+Recalde+50" target="_blank" rel="noopener">Ver centro en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2025 — 2026</div>
+            <div class="card timeline__card">
+              <div class="timeline__title">
+                <h3>Máster en Ciberseguridad</h3>
+              </div>
+              <p class="timeline__place">Universidad Camilo José Cela (UCJC) · Madrid</p>
+              <p>Formación avanzada en seguridad informática, protección de sistemas y buenas prácticas de auditoría.</p>
+              <div class="tags"><span>Ciberseguridad</span><span>Auditoría</span><span>Seguridad</span></div>
+              <a class="link-inline" href="https://www.google.com/maps/search/?api=1&query=Universidad+Camilo+Jos%C3%A9+Cela+Madrid" target="_blank" rel="noopener">Ver centro en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2023 — 2025</div>
+            <div class="card timeline__card">
+              <div class="timeline__title">
+                <h3>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+              </div>
+              <p class="timeline__place">Cebanc · Donostia-San Sebastián</p>
+              <p>Programación, bases de datos, desarrollo de aplicaciones móviles y de escritorio, y entornos multiplataforma.</p>
+              <div class="tags"><span>Java</span><span>Android</span><span>Bases de datos</span><span>Git</span></div>
+              <a class="link-inline" href="https://www.google.com/maps/search/?api=1&query=Cebanc+Paseo+de+Berio+50+Donostia" target="_blank" rel="noopener">Ver centro en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2021 — 2023</div>
+            <div class="card timeline__card">
+              <div class="timeline__title">
+                <h3>Grado Medio en Sistemas Microinformáticos y Redes (SMR)</h3>
+              </div>
+              <p class="timeline__place">Cebanc · Donostia-San Sebastián</p>
+              <p>Sistemas operativos, redes, montaje y mantenimiento de equipos, y soporte a usuarios.</p>
+              <div class="tags"><span>Redes</span><span>Hardware</span><span>Sistemas</span></div>
+              <a class="link-inline" href="https://www.google.com/maps/search/?api=1&query=Cebanc+Paseo+de+Berio+50+Donostia" target="_blank" rel="noopener">Ver centro en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2020 — 2021</div>
+            <div class="card timeline__card">
+              <div class="timeline__title">
+                <h3>Bachillerato</h3>
+              </div>
+              <p class="timeline__place">Larramendi Ikastetxea · Donostia-San Sebastián</p>
+              <p>Formación secundaria y preparación para los estudios superiores.</p>
+              <div class="tags"><span>Bachillerato</span></div>
+              <a class="link-inline" href="https://www.google.com/maps/search/?api=1&query=Larramendi+Ikastetxea+Paseo+de+Heriz+Donostia" target="_blank" rel="noopener">Ver centro en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="complementary reveal">
+          <h3>Formación complementaria</h3>
+          <div class="complementary__grid">
+            <div class="mini-card"><strong>2024</strong><span>Estancia en Richmond (Virginia, EE. UU.)</span></div>
+            <div class="mini-card"><strong>2022</strong><span>Curso de inglés en Florida (EE. UU.)</span></div>
+            <div class="mini-card"><strong>2022</strong><span>Formación básica en prevención de riesgos laborales</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_experiencia_eyebrow">03 — Experiencia</p>
+          <h2 data-i18n="sec_experiencia_title">Experiencia profesional con mapa incluido</h2>
+          <p class="section__lead">Dos etapas reales en entornos distintos: el departamento IT de una gran superficie en Lisboa y el apoyo al desarrollo y mantenimiento web de una empresa internacional en Donostia.</p>
+        </header>
+
+        <div class="experience-grid">
+          <article class="card job-card reveal">
+            <div class="job-card__head">
+              <span class="job-card__date">Feb 2025 — May 2025</span>
+              <span class="badge">Donostia-San Sebastián</span>
+            </div>
+            <h3>Future International Trading</h3>
+            <p class="job-card__role">Asistente y apoyo a programación</p>
+            <ul class="list-check">
+              <li>Asistente y apoyo en tareas de programación.</li>
+              <li>Mantenimiento y mejora de la página web.</li>
+              <li>Trabajo coordinado con el equipo técnico.</li>
+            </ul>
+            <div class="tags"><span>Programación</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div>
+          </article>
+          <article class="card job-card reveal">
+            <div class="job-card__head">
+              <span class="job-card__date">Mar 2023 — Jun 2023</span>
+              <span class="badge">Lisboa, Portugal</span>
+            </div>
+            <h3>Worten</h3>
+            <p class="job-card__role">Asistente técnico · Departamento IT</p>
+            <ul class="list-check">
+              <li>Reparación de equipos informáticos.</li>
+              <li>Instalación de software, incluyendo Windows.</li>
+              <li>Apoyo al área de logística.</li>
+            </ul>
+            <div class="tags"><span>Soporte IT</span><span>Hardware</span><span>Windows</span><span>Logística</span></div>
+          </article>
+        </div>
+
+        <div class="map-panel card reveal" id="mapa-experiencia">
+          <div class="map-panel__head">
+            <div>
+              <p class="eyebrow">Dónde he trabajado</p>
+              <h3>Mapa de experiencia</h3>
+            </div>
+            <div class="map-tabs" role="tablist" aria-label="Ubicaciones de trabajo">
+              <button class="map-tab is-active" type="button" role="tab" aria-selected="true" data-mapa="Future International Trading, Plaza Iribar 2, 20018 Donostia-San Sebastian" data-mapa-nota="Future International Trading · Plaza Iribar 2, Donostia-San Sebastián" data-mapa-url="https://www.google.com/maps/search/?api=1&query=Future+International+Trading+Plaza+Iribar+2+Donostia">Future International Trading</button>
+              <button class="map-tab" type="button" role="tab" aria-selected="false" data-mapa="Worten, Centro Comercial Vasco da Gama, Avenida Dom Joao II, 1990-094 Lisboa" data-mapa-nota="Worten · Centro Comercial Vasco da Gama, Lisboa" data-mapa-url="https://www.google.com/maps/search/?api=1&query=Worten+Centro+Comercial+Vasco+da+Gama+Lisboa">Worten Lisboa</button>
+            </div>
+          </div>
+          <div class="map-frame" id="mapa-frame" data-mapa-activo="Future International Trading, Plaza Iribar 2, 20018 Donostia-San Sebastian">
+            <div class="map-placeholder" id="mapa-placeholder">
+              <svg class="icon icon--lg" aria-hidden="true"><use href="#i-map"></use></svg>
+              <p>El mapa se carga desde Google Maps. Al pulsar el botón, se enviará una petición a Google.</p>
+              <button type="button" class="btn btn--primary btn--sm" id="btn-cargar-mapa">Cargar mapa de Google</button>
+            </div>
+          </div>
+          <div class="map-panel__foot">
+            <p class="muted" id="mapa-nota">Future International Trading · Plaza Iribar 2, Donostia-San Sebastián</p>
+            <a class="link-inline" id="mapa-enlace" href="https://www.google.com/maps/search/?api=1&query=Future+International+Trading+Plaza+Iribar+2+Donostia" target="_blank" rel="noopener">Abrir en Google Maps <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="proyectos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_proyectos_eyebrow">04 — Proyectos</p>
+          <h2 data-i18n="sec_proyectos_title">Trabajos reales de mi trayectoria</h2>
+          <p class="section__lead">Proyectos y tareas reales que he desarrollado en empresa y en formación, con las tecnologías que he utilizado.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="badge badge--live">Proyecto real · 2025</span>
+              <svg class="icon icon--lg" aria-hidden="true"><use href="#i-code"></use></svg>
+            </div>
+            <h3>Mantenimiento y mejora web</h3>
+            <p class="project-card__client">Future International Trading</p>
+            <p>Apoyo a programación y mantenimiento de la página web corporativa, incorporando mejoras continuas y cuidando la experiencia del usuario.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="badge">Proyecto real · 2023</span>
+              <svg class="icon icon--lg" aria-hidden="true"><use href="#i-tools"></use></svg>
+            </div>
+            <h3>Soporte técnico y reparación de equipos</h3>
+            <p class="project-card__client">Worten · Lisboa</p>
+            <p>Diagnóstico y reparación de equipos informáticos, instalación de software y apoyo al área de logística en un entorno internacional.</p>
+            <div class="tags"><span>Soporte IT</span><span>Hardware</span><span>Windows</span><span>Logística</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-card__top">
+              <span class="badge badge--live">En curso · 2026 — 2027</span>
+              <svg class="icon icon--lg" aria-hidden="true"><use href="#i-spark"></use></svg>
+            </div>
+            <h3>Bootcamp IA &amp; Big Data</h3>
+            <p class="project-card__client">Cámara de Comercio de Bilbao</p>
+            <p>Formación práctica en inteligencia artificial y big data, con un proyecto aplicado en desarrollo dentro del programa.</p>
+            <div class="tags"><span>IA</span><span>Big Data</span><span>Análisis de datos</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conocimientos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_conocimientos_eyebrow">05 — Conocimientos</p>
+          <h2 data-i18n="sec_conocimientos_title">Tecnologías, herramientas y formación</h2>
+          <p class="section__lead">Un perfil multidisciplinar: programación, bases de datos, desarrollo móvil, ciberseguridad y datos.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+            <h3>Lenguajes de programación</h3>
+            <div class="chips"><span>Java</span><span>JavaScript</span><span>SQL</span><span>C#</span><span>HTML</span><span>CSS</span><span>PHP</span></div>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tools"></use></svg></span>
+            <h3>Frameworks y entornos</h3>
+            <div class="chips"><span>Android Studio</span><span>Eclipse</span><span>Unity</span><span>Odoo</span></div>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></span>
+            <h3>Bases de datos</h3>
+            <div class="chips"><span>Oracle</span><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span></div>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            <h3>Control de versiones</h3>
+            <div class="chips"><span>Git</span><span>GitHub</span></div>
+            <p class="muted">Gestión de código, ramas y trabajo colaborativo.</p>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+            <h3>Ciberseguridad</h3>
+            <div class="chips"><span>Fundamentos de seguridad</span><span>Auditoría básica</span><span>Buenas prácticas</span><span>Protección de sistemas</span></div>
+            <p class="muted">Formación de Máster en Ciberseguridad por la UCJC.</p>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+            <h3>IA y Big Data</h3>
+            <div class="chips"><span>Formación en curso</span><span>Análisis de datos</span><span>Automatización</span><span>IA aplicada</span></div>
+            <p class="muted">Bootcamp IA &amp; Data en la Cámara de Comercio de Bilbao.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="sec_servicios_eyebrow">06 — Servicios</p>
+          <h2 data-i18n="sec_servicios_title">Servicios profesionales</h2>
+          <p class="section__lead">Elige el servicio que necesitas, añádelo al carrito y termina la compra en la pasarela segura de Stripe. Los precios incluyen IVA.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tools"></use></svg></span>
+              <span class="service-card__unit">servicio</span>
+            </div>
+            <h3>Reparación y puesta a punto de PC</h3>
+            <p>Diagnóstico, limpieza, instalación de Windows y software, y configuración básica del equipo.</p>
+            <ul class="service-card__features">
+              <li>Diagnóstico inicial</li>
+              <li>Limpieza y mantenimiento</li>
+              <li>Instalación de Windows y programas</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><strong>40</strong> € <span>IVA incluido</span></p>
+              <button class="btn btn--primary btn--sm js-add-cart" type="button" data-codigo="PC" data-nombre="Reparación y puesta a punto de PC" data-precio="40.00" data-unidad="servicio">Añadir</button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg></span>
+              <span class="service-card__unit">hora</span>
+            </div>
+            <h3>Soporte informático</h3>
+            <p>Resolución de incidencias de software, configuración, redes domésticas y copias de seguridad.</p>
+            <ul class="service-card__features">
+              <li>Atención remota o presencial</li>
+              <li>Incidencias de software</li>
+              <li>Configuración y copias de seguridad</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><strong>25</strong> € <span>IVA incluido / hora</span></p>
+              <button class="btn btn--primary btn--sm js-add-cart" type="button" data-codigo="SOPORTE" data-nombre="Soporte informático" data-precio="25.00" data-unidad="hora">Añadir hora</button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+              <span class="service-card__unit">proyecto</span>
+            </div>
+            <h3>Desarrollo web y aplicaciones</h3>
+            <p>Web responsive, aplicación Android o de escritorio y base de datos. Presupuesto según alcance.</p>
+            <ul class="service-card__features">
+              <li>Diseño y desarrollo web</li>
+              <li>Aplicaciones multiplataforma</li>
+              <li>Integración con bases de datos</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><span class="price__from">desde</span> <strong>300</strong> € <span>IVA incluido</span></p>
+              <button class="btn btn--primary btn--sm js-add-cart" type="button" data-codigo="WEB" data-nombre="Desarrollo web y aplicaciones" data-precio="300.00" data-unidad="proyecto">Añadir base</button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+              <span class="service-card__unit">servicio</span>
+            </div>
+            <h3>Auditoría básica de ciberseguridad</h3>
+            <p>Revisión de la configuración y buenas prácticas de seguridad, con informe de recomendaciones.</p>
+            <ul class="service-card__features">
+              <li>Revisión de contraseñas y accesos</li>
+              <li>Actualizaciones y copias de seguridad</li>
+              <li>Informe con recomendaciones</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><strong>120</strong> € <span>IVA incluido</span></p>
+              <button class="btn btn--primary btn--sm js-add-cart" type="button" data-codigo="AUDITORIA" data-nombre="Auditoría básica de ciberseguridad" data-precio="120.00" data-unidad="servicio">Añadir</button>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+              <span class="service-card__unit">hora</span>
+            </div>
+            <h3>Clases de programación</h3>
+            <p>Clases prácticas de Java, JavaScript, SQL, Android o Unity, adaptadas a tu nivel.</p>
+            <ul class="service-card__features">
+              <li>Online o presencial</li>
+              <li>Ejercicios prácticos</li>
+              <li>Material de apoyo</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><strong>20</strong> € <span>IVA incluido / hora</span></p>
+              <button class="btn btn--primary btn--sm js-add-cart" type="button" data-codigo="CLASES" data-nombre="Clases de programación" data-precio="20.00" data-unidad="hora">Añadir hora</button>
+            </div>
+          </article>
+
+          <article class="card service-card service-card--consult reveal">
+            <div class="service-card__top">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+              <span class="service-card__unit">a consultar</span>
+            </div>
+            <h3>Consultoría IA y Big Data</h3>
+            <p>Análisis de datos, automatización de tareas y orientación para aplicar IA en tu proyecto o negocio.</p>
+            <ul class="service-card__features">
+              <li>Estudio de necesidades</li>
+              <li>Propuesta de automatización</li>
+              <li>Orientación personalizada</li>
+            </ul>
+            <div class="service-card__foot">
+              <p class="price"><strong>A consultar</strong></p>
+              <a class="btn btn--ghost btn--sm" href="https://mail.google.com/mail/?view=cm&fs=1&to=lopezaitor726@gmail.com&su=Presupuesto%20IA%20y%20Big%20Data" target="_blank" rel="noopener noreferrer">Solicitar presupuesto</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="trust-panel reveal">
+          <div class="trust-panel__head">
+            <p class="eyebrow">Seguridad en 3 capas</p>
+            <h3>Tu compra, protegida de principio a fin</h3>
+            <p>Además del 3D Secure del banco, la web aplica tres capas de protección independientes.</p>
+          </div>
+          <div class="trust-grid">
+            <div class="trust-item">
+              <span class="trust-item__num">01</span>
+              <h4>Cuenta protegida</h4>
+              <p>Contraseñas con hash scrypt, sesión firmada, cookie HttpOnly y límite de intentos.</p>
+            </div>
+            <div class="trust-item">
+              <span class="trust-item__num">02</span>
+              <h4>Pago verificado</h4>
+              <p>Stripe Checkout con 3D Secure, webhook firmado y confirmación del importe en COBOL.</p>
+            </div>
+            <div class="trust-item">
+              <span class="trust-item__num">03</span>
+              <h4>Aplicación blindada</h4>
+              <p>CSP, cabeceras de seguridad, validación de origen y cero datos de tarjeta en el servidor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">07 — Contacto</p>
+          <h2 data-i18n="contact_title">¿Hablamos de tu proyecto o incidencia?</h2>
+          <p class="section__lead" data-i18n="contact_lead">Escríbeme y te responderé lo antes posible. También puedes conectar conmigo en LinkedIn.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3 data-i18n="contact_data_title">Datos de contacto</h3>
+            <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=lopezaitor726@gmail.com" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <span><small>Email</small><strong>lopezaitor726@gmail.com</strong></span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/aitor-l%C3%B3pez-fern%C3%A1ndez-19786723a/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></span>
+              <span><small>LinkedIn</small><strong>Aitor López Fernández</strong></span>
+            </a>
+            <div class="contact-link contact-link--static">
+              <span class="contact-link__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <span><small>Ubicación</small><strong>Donostia-San Sebastián</strong></span>
+            </div>
+            <a class="btn btn--ghost btn--full" href="cv.html" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> Ver CV completo
+            </a>
+            <a class="btn btn--primary btn--full" href="telefono.html">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg> Abrir Teléfono AL
+            </a>
+          </div>
+
+          <form class="card contact-form reveal" id="form-contacto" novalidate>
+            <h3 data-i18n="contact_msg_title">Envíame un mensaje</h3>
+            <label><span data-i18n="form_name">Nombre</span>
+              <input type="text" name="nombre" autocomplete="name" maxlength="80" required>
+            </label>
+            <label><span data-i18n="form_email">Tu email</span>
+              <input type="email" name="email" autocomplete="email" maxlength="120" required>
+            </label>
+            <label><span data-i18n="form_msg">Mensaje</span>
+              <textarea name="mensaje" rows="4" maxlength="1500" required></textarea>
+            </label>
+            <p class="form-error" id="contacto-error" role="alert" hidden></p>
+            <button class="btn btn--primary btn--full" type="submit"><span data-i18n="form_submit">Preparar email</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+            <p class="form-hint">Se abrirá tu programa de correo con el mensaje preparado. No se guarda nada en esta web.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Aitor López Fernández, inicio">
+          <img class="brand__logo brand__logo--lg" src="assets/Emblema dorado ALF con letras rojas.png" alt="" width="44" height="44" decoding="async">
+          <span class="brand__text"><strong>Aitor López Fernández</strong><small>Técnico Informático · DAM · Ciberseguridad</small></span>
+        </a>
+        <p class="muted">Portfolio profesional y servicios técnicos en Donostia-San Sebastián. Pagos seguros con Stripe y 3D Secure.</p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <nav class="footer-nav" aria-label="Enlaces del pie">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#formacion">Formación</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Información</h4>
+        <nav class="footer-nav" aria-label="Información legal">
+          <a href="legal.html">Aviso legal y privacidad</a>
+          <a href="cv.html" target="_blank" rel="noopener">CV público</a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lopezaitor726@gmail.com" target="_blank" rel="noopener noreferrer">lopezaitor726@gmail.com</a>
+          <a href="https://www.linkedin.com/in/aitor-l%C3%B3pez-fern%C3%A1ndez-19786723a/" target="_blank" rel="noopener">LinkedIn</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span id="anio">2026</span> Aitor López Fernández. Todos los derechos reservados.</p>
+      <p class="muted">Hecho con HTML, CSS, JavaScript y COBOL · Pagos con Stripe · 3D Secure</p>
+    </div>
+  </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-panel" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-panel__head">
+      <div>
+        <p class="eyebrow">Tu pedido</p>
+        <h2 id="cart-title">Carrito</h2>
+      </div>
+      <button class="icon-btn" id="btn-cerrar-carrito" type="button" aria-label="Cerrar carrito">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="cart-panel__body" id="cart-items"></div>
+    <div class="cart-panel__empty" id="cart-empty">
+      <svg class="icon icon--lg" aria-hidden="true"><use href="#i-cart"></use></svg>
+      <p>Tu carrito está vacío.</p>
+      <a class="btn btn--primary btn--sm" href="#servicios" id="btn-ir-servicios">Ver servicios</a>
+    </div>
+    <div class="cart-panel__foot" id="cart-foot" hidden>
+      <dl class="totals">
+        <div><dt>Base imponible</dt><dd id="cart-base">0,00 €</dd></div>
+        <div><dt>IVA (21%)</dt><dd id="cart-iva">0,00 €</dd></div>
+        <div class="totals__total"><dt>Total</dt><dd id="cart-total">0,00 €</dd></div>
+      </dl>
+      <p class="muted">Precios con IVA incluido. Pago seguro con Stripe y 3D Secure.</p>
+      <button class="btn btn--primary btn--full" type="button" id="btn-checkout">Tramitar pedido</button>
+      <p class="form-hint" id="checkout-hint">Se abrirá la pasarela segura de Stripe con 3D Secure. Podrás pagar con tarjeta.</p>
+    </div>
+  </aside>
+
+  <dialog class="modal" id="modal-auth" aria-labelledby="auth-title">
+    <div class="modal__head">
+      <div>
+        <p class="eyebrow">Área de cliente</p>
+        <h2 id="auth-title">Iniciar sesión</h2>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog="modal-auth" aria-label="Cerrar">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="auth-tabs" role="tablist" aria-label="Acceso o registro">
+      <button class="auth-tab is-active" type="button" role="tab" aria-selected="true" data-auth-tab="login">Iniciar sesión</button>
+      <button class="auth-tab" type="button" role="tab" aria-selected="false" data-auth-tab="registro">Crear cuenta</button>
+    </div>
+    <form class="form" id="form-login" novalidate>
+      <label>Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Contraseña
+        <span class="input-wrap">
+          <input type="password" name="password" autocomplete="current-password" required>
+          <button type="button" class="input-toggle" data-toggle-password>Mostrar</button>
+        </span>
+      </label>
+      <p class="form-error" id="login-error" role="alert" hidden></p>
+      <button class="btn btn--primary btn--full" type="submit">Entrar</button>
+    </form>
+    <form class="form" id="form-registro" novalidate hidden>
+      <label>Nombre y apellidos
+        <input type="text" name="nombre" autocomplete="name" maxlength="80" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>Contraseña
+        <span class="input-wrap">
+          <input type="password" name="password" autocomplete="new-password" minlength="8" required>
+          <button type="button" class="input-toggle" data-toggle-password>Mostrar</button>
+        </span>
+      </label>
+      <p class="form-hint">Mínimo 8 caracteres, una letra y un número.</p>
+      <p class="form-error" id="registro-error" role="alert" hidden></p>
+      <button class="btn btn--primary btn--full" type="submit">Crear cuenta</button>
+    </form>
+    <p class="modal__legal">Al continuar aceptas la <a href="legal.html" target="_blank" rel="noopener">política de privacidad</a>.</p>
+  </dialog>
+
+  <dialog class="modal modal--wide" id="modal-pedidos" aria-labelledby="pedidos-title">
+    <div class="modal__head">
+      <div>
+        <p class="eyebrow">Área de cliente</p>
+        <h2 id="pedidos-title">Mis pedidos</h2>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog="modal-pedidos" aria-label="Cerrar">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="orders" id="pedidos-lista"></div>
+  </dialog>
+
+  <dialog class="modal" id="modal-exito" aria-labelledby="exito-title">
+    <div class="success">
+      <div class="success__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></div>
+      <p class="eyebrow">Pago confirmado</p>
+      <h2 id="exito-title">¡Gracias por tu compra!</h2>
+      <p id="exito-texto">Tu pedido se ha registrado correctamente.</p>
+      <div class="success__details" id="exito-detalles"></div>
+      <div class="modal__actions">
+        <button class="btn btn--primary" type="button" data-close-dialog="modal-exito">Cerrar</button>
+        <button class="btn btn--ghost" type="button" id="btn-ver-pedidos">Ver mis pedidos</button>
+        <button class="btn btn--ghost" type="button" id="btn-reintentar-pago" hidden>Reintentar confirmación</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript">Esta web necesita JavaScript y servidor HTTP. Si abres este archivo localmente con doble clic, ejecuta <code>iniciar.bat</code> y entra en <a href="http://localhost:3000">http://localhost:3000</a>. También puedes contactar en <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lopezaitor726@gmail.com" target="_blank" rel="noopener noreferrer">lopezaitor726@gmail.com</a>.</div>
+  </noscript>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const lang = "vi";
+      if (lang !== "es") {
+        document.cookie = "googtrans=/es/" + lang + "; path=/;";
+        document.cookie = "googtrans=/es/" + lang + "; path=/; domain=" + window.location.hostname;
+      }
+    });
+  </script>
+</body>
+</html>
