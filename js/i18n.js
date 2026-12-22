@@ -1,7 +1,8 @@
 'use strict';
 
 /* =========================================================
-   Aitor López Fernández — Módulo Multiidioma con Google Translate (Página Completa)
+   Aitor López Fernández — Módulo Multiidioma (63 Idiomas)
+   Traducción 100% de toda la página integrada con Google Translate.
    ========================================================= */
 
 window.googleTranslateElementInit = function() {
@@ -20,7 +21,7 @@ window.googleTranslateElementInit = function() {
   } catch (e) {}
 };
 
-function initGoogleTranslateSync() {
+function initMultiLanguage() {
   const select = document.getElementById('cyber-lang-select');
   if (!select) return;
 
@@ -61,9 +62,9 @@ function initGoogleTranslateSync() {
           gtCombo.dispatchEvent(new Event('change'));
         }
       }
-    }, 300);
-    setTimeout(() => clearInterval(checkInterval), 8000);
+    }, 250);
+    setTimeout(() => clearInterval(checkInterval), 6000);
   }
 }
 
-document.addEventListener('DOMContentLoaded', initGoogleTranslateSync);
+document.addEventListener('DOMContentLoaded', initMultiLanguage);
