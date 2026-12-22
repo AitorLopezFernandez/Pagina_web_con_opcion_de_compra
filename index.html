@@ -20,6 +20,7 @@
   <script src="js/checkout.js" defer></script>
   <script src="js/maps.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/translations.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </head>
 <body>
@@ -63,14 +64,14 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#formacion">Formación</a>
-        <a href="#experiencia">Experiencia</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#conocimientos">Conocimientos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="telefono.html">Teléfono</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+        <a href="#formacion" data-i18n="nav_formacion">Formación</a>
+        <a href="#experiencia" data-i18n="nav_experiencia">Experiencia</a>
+        <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
+        <a href="#conocimientos" data-i18n="nav_conocimientos">Conocimientos</a>
+        <a href="#servicios" data-i18n="nav_servicios">Servicios</a>
+        <a href="telefono.html" data-i18n="nav_telefono">Teléfono</a>
+        <a href="#contacto" data-i18n="nav_contacto">Contacto</a>
       </nav>
 
       <div class="header-actions">
@@ -184,14 +185,14 @@
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__grid">
         <div class="hero__content reveal">
-          <p class="eyebrow">Portfolio profesional · Donostia-San Sebastián</p>
+          <p class="eyebrow" data-i18n="hero_eyebrow">Portfolio profesional · Donostia-San Sebastián</p>
           <h1>Aitor López <span>Fernández</span></h1>
-          <p class="hero__roles"><span class="hero__roles-prefix">Especializado en</span> <span id="rol-dinamico">Técnico Informático</span></p>
-          <p class="hero__lead">Técnico informático y desarrollador de aplicaciones multiplataforma, con Máster en Ciberseguridad y Bootcamp de IA &amp; Big Data en curso. Me gusta convertir problemas técnicos en soluciones reales, seguras y bien terminadas.</p>
+          <p class="hero__roles"><span class="hero__roles-prefix" data-i18n="hero_role_prefix">Especializado en</span> <span id="rol-dinamico">Técnico Informático</span></p>
+          <p class="hero__lead" data-i18n="hero_desc">Técnico informático y desarrollador de aplicaciones multiplataforma, con Máster en Ciberseguridad y Bootcamp de IA &amp; Big Data en curso. Me gusta convertir problemas técnicos en soluciones reales, seguras y bien terminadas.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#servicios">Ver servicios <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
-            <a class="btn btn--ghost" href="cv.html" target="_blank" rel="noopener">Ver CV</a>
-            <a class="btn btn--ghost" href="#contacto">Contacto</a>
+            <a class="btn btn--primary" href="#servicios"><span data-i18n="btn_services">Ver servicios</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="btn btn--ghost" href="cv.html" target="_blank" rel="noopener" data-i18n="btn_cv">Ver CV</a>
+            <a class="btn btn--ghost" href="#contacto" data-i18n="btn_contact">Contacto</a>
           </div>
           <ul class="hero__badges" aria-label="Datos destacados">
             <li><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Pago seguro con Stripe</li>
@@ -225,9 +226,9 @@
             <span class="monogram__dot monogram__dot--3" aria-hidden="true"></span>
           </div>
           <div class="hero__stats">
-            <div><strong>5</strong><span>titulaciones</span></div>
-            <div><strong>3</strong><span>idiomas</span></div>
-            <div><strong>2</strong><span>experiencias IT</span></div>
+            <div><strong>5</strong><span data-i18n="stat_titles">titulaciones</span></div>
+            <div><strong>3</strong><span data-i18n="stat_langs">idiomas</span></div>
+            <div><strong>2</strong><span data-i18n="stat_exp">experiencias IT</span></div>
           </div>
         </div>
       </div>
@@ -236,8 +237,8 @@
     <section class="section" id="sobre-mi">
       <div class="container">
         <header class="section__head reveal">
-          <p class="eyebrow">01 — Sobre mí</p>
-          <h2>Perfil técnico, curioso y en constante aprendizaje</h2>
+          <p class="eyebrow" data-i18n="sec_about_eyebrow">01 — Sobre mí</p>
+          <h2 data-i18n="sec_about_title">Perfil técnico, curioso y en constante aprendizaje</h2>
           <p class="section__lead">Soy Aitor López Fernández, técnico informático y desarrollador de aplicaciones multiplataforma afincado en Donostia. Me formé en Cebanc en Sistemas Microinformáticos y Redes y en Desarrollo de Aplicaciones Multiplataforma, y sigo creciendo con un Máster en Ciberseguridad y un Bootcamp de IA &amp; Big Data en la Cámara de Comercio de Bilbao. He trabajado en soporte IT y mantenimiento web en Lisboa y Donostia, y disfruto resolviendo problemas técnicos, aprendiendo tecnologías nuevas y colaborando en entornos internacionales.</p>
         </header>
 
@@ -666,13 +667,13 @@
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">07 — Contacto</p>
-          <h2>¿Hablamos de tu proyecto o incidencia?</h2>
-          <p class="section__lead">Escríbeme y te responderé lo antes posible. También puedes conectar conmigo en LinkedIn.</p>
+          <h2 data-i18n="contact_title">¿Hablamos de tu proyecto o incidencia?</h2>
+          <p class="section__lead" data-i18n="contact_lead">Escríbeme y te responderé lo antes posible. También puedes conectar conmigo en LinkedIn.</p>
         </header>
 
         <div class="contact-grid">
           <div class="card contact-card reveal">
-            <h3>Datos de contacto</h3>
+            <h3 data-i18n="contact_data_title">Datos de contacto</h3>
             <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=lopezaitor726@gmail.com" target="_blank" rel="noopener noreferrer">
               <span class="contact-link__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
               <span><small>Email</small><strong>lopezaitor726@gmail.com</strong></span>
@@ -694,18 +695,18 @@
           </div>
 
           <form class="card contact-form reveal" id="form-contacto" novalidate>
-            <h3>Envíame un mensaje</h3>
-            <label>Nombre
+            <h3 data-i18n="contact_msg_title">Envíame un mensaje</h3>
+            <label><span data-i18n="form_name">Nombre</span>
               <input type="text" name="nombre" autocomplete="name" maxlength="80" required>
             </label>
-            <label>Tu email
+            <label><span data-i18n="form_email">Tu email</span>
               <input type="email" name="email" autocomplete="email" maxlength="120" required>
             </label>
-            <label>Mensaje
+            <label><span data-i18n="form_msg">Mensaje</span>
               <textarea name="mensaje" rows="4" maxlength="1500" required></textarea>
             </label>
             <p class="form-error" id="contacto-error" role="alert" hidden></p>
-            <button class="btn btn--primary btn--full" type="submit">Preparar email <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+            <button class="btn btn--primary btn--full" type="submit"><span data-i18n="form_submit">Preparar email</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
             <p class="form-hint">Se abrirá tu programa de correo con el mensaje preparado. No se guarda nada en esta web.</p>
           </form>
         </div>
